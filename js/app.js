@@ -109,9 +109,9 @@ pageInfo.textContent = `Página ${page} de ${totalPages()}`;
 
 function render(){
 
-showLoader(); // mostrar spinner
+showLoader(); 
 
-countriesContainer.innerHTML = ""; // limpiar países actuales
+countriesContainer.innerHTML = ""; 
 
 setTimeout(()=>{
 
@@ -119,9 +119,9 @@ renderCountries();
 renderPagination();
 updateInfo();
 
-hideLoader(); // ocultar spinner
+hideLoader(); 
 
-},400); // pequeño delay para que se vea el spinner
+},400); 
 
 }
 
