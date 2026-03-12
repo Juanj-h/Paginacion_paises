@@ -1,0 +1,79 @@
+body{
+font-family: Arial;
+background:#615c5c;
+text-align:center;
+margin:0;
+}
+
+h1{
+margin-top:20px;
+}
+
+.controls{
+margin:20px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+gap:20px;
+padding:20px;
+}
+
+.card{
+background:rgb(212, 220, 226);
+padding:15px;
+border-radius:8px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card img{
+width:80px;
+}
+
+.pagination{
+margin:20px;
+}
+
+button{
+padding:8px 12px;
+margin:3px;
+border:none;
+background:#22c1d6;
+cursor:pointer;
+border-radius:4px;
+}
+
+button.active{
+background:#3498db;
+color:white;
+}
+
+button:disabled{
+background:#ccc;
+}
+
+.loader{
+display:flex;
+flex-direction:column;
+align-items:center;
+margin:20px;
+}
+
+.spinner{
+width:40px;
+height:40px;
+border:5px solid #ddd;
+border-top:5px solid #3498db;
+border-radius:50%;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+.hidden{
+display:none;
+}
